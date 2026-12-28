@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="SA04 · Public Cloud Operations: Visibility, Infrastructure and Consumption Models">
+  <rect width="900" height="420" fill="#0f172a"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#e2e8f0}
+    .t{font-size:17px;font-weight:700}
+    .s{font-size:13px;fill:#94a3b8}
+    .b{fill:#1e293b;stroke:#38bdf8;stroke-width:2}
+    .c{fill:#1e293b;stroke:#2dd4bf;stroke-width:2}
+    .l{stroke:#64748b;stroke-width:2;fill:none}
+    .d{stroke:#2dd4bf;stroke-width:2;fill:none;stroke-dasharray:6 5}
+  </style>
+  <text x="30" y="40" class="t" style="font-size:17px">SA04 · Public Cloud Operations: Visibility, Infrastructure and Consumption Models</text>
+  <rect class="b" x="30" y="90" width="220" height="90" rx="10"/>
+  <text x="140" y="131" class="t" text-anchor="middle">Web subnet</text>
+  <text x="140" y="155" class="s" text-anchor="middle">public load balancer</text>
+  <path class="l" d="M250 135 H340"/>
+  <rect class="b" x="340" y="90" width="220" height="90" rx="10"/>
+  <text x="450" y="131" class="t" text-anchor="middle">App subnet</text>
+  <text x="450" y="155" class="s" text-anchor="middle">private</text>
+  <path class="l" d="M560 135 H650"/>
+  <rect class="b" x="650" y="90" width="220" height="90" rx="10"/>
+  <text x="760" y="131" class="t" text-anchor="middle">Database subnet</text>
+  <text x="760" y="155" class="s" text-anchor="middle">private</text>
+  <path class="d" d="M140 180 V270"/>
+  <rect class="c" x="30" y="270" width="220" height="90" rx="10"/>
+  <text x="140" y="311" class="t" text-anchor="middle">Audit log</text>
+  <text x="140" y="335" class="s" text-anchor="middle">admin actions only</text>
+  <path class="d" d="M760 180 V270"/>
+  <rect class="c" x="650" y="270" width="220" height="90" rx="10"/>
+  <text x="760" y="311" class="t" text-anchor="middle">SOC</text>
+  <text x="760" y="335" class="s" text-anchor="middle">cannot see east-west traffic</text>
+  <text x="30" y="400" class="s">Situation in the scenario, not a solution. Generic components, no vendor logos.</text>
+</svg>
